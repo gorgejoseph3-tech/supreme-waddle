@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Love 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        *{box-sizing:border-box;margin:0;padding:0}
+        body{
+            min-height:100vh;
+            background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-family:'Poppins',sans-serif;
+        }
+        .card{
+            background:rgba(255,255,255,0.9);
+            padding:40px 30px;
+            max-width:420px;
+            width:100%;
+            text-align:center;
+            border-radius:24px;
+            box-shadow:0 20px 40px rgba(0,0,0,0.15);
+            animation:fadeIn 1.5s ease;
+        }
+        h1{
+            font-family:'Great Vibes',cursive;
+            font-size:48px;
+            color:#e63946;
+            margin-bottom:10px;
+        }
+        .heart{
+            font-size:40px;
+            animation:pulse 1.5s infinite;
+            margin:10px 0 20px;
+        }
+        p{
+            font-size:15px;
+            line-height:1.7;
+            color:#333;
+            margin-bottom:25px;
+        }
+        h2{
+            margin:20px 0;
+            color:#d62828;
+            font-size:22px;
+        }
+        .buttons{
+            display:flex;
+            justify-content:center;
+            gap:15px;
+            margin-top:10px;
+        }
+        button{
+            border:none;
+            padding:12px 22px;
+            border-radius:50px;
+            font-size:16px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+        .yes{
+            background:#e63946;
+            color:white;
+            box-shadow:0 8px 20px rgba(230,57,70,0.4);
+        }
+        .yes:hover{transform:scale(1.08)}
+        .no{
+            background:#f1f1f1;
+        }
+        .no:hover{transform:scale(1.08)}
+        .footer{
+            margin-top:25px;
+            font-size:12px;
+            color:#666;
+        }
+        .message{
+            margin-top:20px;
+            font-size:18px;
+            color:#e63946;
+            display:none;
+            animation:fadeIn 1s ease;
+        }
+        @keyframes pulse{
+            0%{transform:scale(1)}
+            50%{transform:scale(1.2)}
+            100%{transform:scale(1)}
+        }
+        @keyframes fadeIn{
+            from{opacity:0;transform:translateY(20px)}
+            to{opacity:1;transform:translateY(0)}
+        }
+    </style>
+</head>
+<body><div class="card">
+    <h1>My Love 💖</h1>
+    <div class="heart">❤️</div>
+    <p>
+        From the moment you came into my life, everything changed for the better.
+        You are my happiness, my peace, my smile, and my dream.
+        I can’t imagine my future without you in it.
+    </p>
+
+    <h2>Will You Be Mine Forever? 💍</h2>
+
+    <div class="buttons">
+        <button class="yes" onclick="sayYes()">YES ❤️</button>
+        <button class="no" onclick="sayNo()">No 🙈</button>
+    </div>
+
+    <div class="message" id="message"></div>
+
+    <div class="footer">Made with ❤️ just for you</div>
+</div>
+
+<script>
+    function sayYes(){
+        const msg = document.getElementById('message');
+        msg.style.display = 'block';
+        msg.innerHTML = 'You just made me
